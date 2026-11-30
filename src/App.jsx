@@ -14,6 +14,9 @@ import ImperativeDemo from './useImperativeHandle/ImperativeHandleDemo'
 import EffectEventDemo from './useEffectEvent/EffectEventDemo'
 import DebugValueDemo from './useDebugValue/DebugValueDemo'
 import SyncExternalStoreDemo from './useExternalSyncStore/ExternalStore'
+import LayoutEffectDemo from './useLayoutEffect/LayoutEffectDemo'
+import CallbackPractise from './useCallback/CallbackPractise'
+import LayoutPractise from './useLayoutEffect/LayoutPractise'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -29,7 +32,10 @@ function App() {
      {/* <ImperativeDemo/> */}
      {/* <EffectEventDemo/>  */}
      {/* <DebugValueDemo/> */}
-     <SyncExternalStoreDemo/>
+     {/* <SyncExternalStoreDemo/> */}
+     {/* <LayoutEffectDemo/> */}
+      {/* <LayoutPractise/> */}
+     <CallbackPractise/>
     </div>
   )
 }

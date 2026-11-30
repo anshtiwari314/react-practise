@@ -1,11 +1,11 @@
-import React, { useState, useRef, useLayoutEffect } from "react";
+import React, { useState, useRef, useLayoutEffect,useEffect } from "react";
 
 function SmartTooltip({ targetRect, children }) {
   const tooltipRef = useRef(null);
   const [tooltipHeight, setTooltipHeight] = useState(0);
 
   // Measure the tooltip's actual height BEFORE the browser paints it
-  useLayoutEffect(() => {
+  useEffect(() => {
     const { height } = tooltipRef.current.getBoundingClientRect();
     setTooltipHeight(height);
   }, []);
@@ -42,7 +42,9 @@ export default function LayoutEffectDemo() {
     if (rect) {
       setRect(null);
     } else {
-      setRect(buttonRef.current.getBoundingClientRect());
+      let dimensions=buttonRef.current.getBoundingClientRect()
+      console.log("dim ",dimensions)
+      setRect(dimensions);
     }
   };
 
