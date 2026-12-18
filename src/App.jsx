@@ -8,15 +8,16 @@ import CallbackDemo from './useCallback/CallbackDemo'
 import OptimisticDemo1 from './useOptimistic/OptimisticDemo1'
 import OptimisticDemo2 from './useOptimistic/OptimisticDemo2'
 import NewsletterForm from './useActionState/Actions'
-import FormStatusDemo from './useFormState/FormState'
-//import FormStatusDemo from './useFormState/FormStateDemo'
 import ImperativeDemo from './useImperativeHandle/ImperativeHandleDemo'
 import EffectEventDemo from './useEffectEvent/EffectEventDemo'
 import DebugValueDemo from './useDebugValue/DebugValueDemo'
 import SyncExternalStoreDemo from './useExternalSyncStore/ExternalStore'
 import LayoutEffectDemo from './useLayoutEffect/LayoutEffectDemo'
+import LayoutPractise from './useLayoutEffect/LayoutEffectDemo2'
 import CallbackPractise from './useCallback/CallbackPractise'
-import LayoutPractise from './useLayoutEffect/LayoutPractise'
+import ActionsPractise from './useActionState/ActionsPractise'
+import EffectEventPractise from './useEffectEvent/EffectEventPractise'
+import OptimisticPractise from './useOptimistic/OptimisticPractise'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -35,7 +36,9 @@ function App() {
      {/* <SyncExternalStoreDemo/> */}
      {/* <LayoutEffectDemo/> */}
       {/* <LayoutPractise/> */}
-     <CallbackPractise/>
+      {/* <ActionsPractise/> */}
+      {/* <FormStatusPracise/> */}
+      <OptimisticPractise/>
     </div>
   )
 }

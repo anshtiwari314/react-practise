@@ -9,7 +9,7 @@ export default function Memo(){
 
     // const myFunc = ()=>{
     //     console.log("inside myFunc")
-    //     return state*2 
+    //     return count*2 
     // }
     
     let myFunc= useMemo(()=>{
