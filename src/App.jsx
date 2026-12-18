@@ -19,10 +19,14 @@ import ActionsPractise from './useActionState/ActionsPractise'
 import EffectEventPractise from './useEffectEvent/EffectEventPractise'
 import OptimisticPractise from './useOptimistic/OptimisticPractise'
 
+import { Provider } from 'react-redux';
+import { store } from './app/store';
+
 function App() {
   const [count, setCount] = useState(0)
 
   return (
+    <Provider store={store}>
     <div>
       {/* <Memo/> */}
       {/* <CallbackDemo/> */}
@@ -40,6 +44,7 @@ function App() {
       {/* <FormStatusPracise/> */}
       <OptimisticPractise/>
     </div>
+    </Provider>
   )
 }
 

@@ -28,8 +28,8 @@ export default function CallbackDemo(){
             <h3>Count: {count}</h3>
 
             {/* Passing the memoized function to the child */}
-            <ChildButton onIncrement={handleIncrement} />
-
+            {/* <ChildButton {...{onIncrement:handleIncrement}} /> */}
+            
             <button onClick={() => setDarkTheme(prev => !prev)}>
                 Toggle Theme
             </button>
